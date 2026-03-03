@@ -1,0 +1,22 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:impeccable.style)",
+      "WebFetch(domain:github.com)",
+      "WebFetch(domain:raw.githubusercontent.com)",
+      "Bash(npx create-next-app@latest:*)",
+      "Bash(npm:*)",
+      "Bash(node:*)",
+      "Bash(npx next:*)",
+      "Bash(curl:*)",
+      "Bash(npx playwright:*)",
+      "Bash(netstat:*)",
+      "Bash(taskkill:*)",
+      "Bash(cmd:*)",
+      "Bash(powershell:*)",
+      "mcp__ide__getDiagnostics",
+      "WebFetch(domain:localhost)",
+      "Bash(rm:*)"
+    ]
+  }
+}

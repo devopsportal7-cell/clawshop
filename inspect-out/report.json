@@ -1,0 +1,607 @@
+[
+  {
+    "url": "http://localhost:3000",
+    "name": "home",
+    "title": "ClawShop — AI Agent Marketplace",
+    "consoleErrs": [],
+    "netErrs": [
+      {
+        "url": "http://localhost:3000/?_rsc=fsnpp",
+        "failure": "net::ERR_ABORTED"
+      }
+    ],
+    "metrics": [
+      {
+        "type": "TOUCH_TARGET",
+        "msg": "a[Skip to content] size: 1×1px"
+      },
+      {
+        "type": "TOUCH_TARGET",
+        "msg": "a[ClawShop] size: 111×28px"
+      },
+      {
+        "type": "TOUCH_TARGET",
+        "msg": "a[Browse Agents] size: 101×20px"
+      },
+      {
+        "type": "TOUCH_TARGET",
+        "msg": "a[Verification] size: 78×20px"
+      },
+      {
+        "type": "TOUCH_TARGET",
+        "msg": "a[Publish] size: 49×20px"
+      },
+      {
+        "type": "TOUCH_TARGET",
+        "msg": "button[Sign in] size: 45×20px"
+      },
+      {
+        "type": "TOUCH_TARGET",
+        "msg": "a[View all] size: 67×20px"
+      },
+      {
+        "type": "TOUCH_TARGET",
+        "msg": "a[How verification works] size: 176×21px"
+      },
+      {
+        "type": "TOUCH_TARGET",
+        "msg": "a[All agents] size: 81×20px"
+      },
+      {
+        "type": "TOUCH_TARGET",
+        "msg": "a[Browse Agents] size: 96×18px"
+      },
+      {
+        "type": "TOUCH_TARGET",
+        "msg": "a[Publish an Agent] size: 108×18px"
+      },
+      {
+        "type": "TOUCH_TARGET",
+        "msg": "a[Verification] size: 73×18px"
+      },
+      {
+        "type": "TOUCH_TARGET",
+        "msg": "a[About] size: 40×18px"
+      },
+      {
+        "type": "TOUCH_TARGET",
+        "msg": "a[Blog] size: 27×18px"
+      },
+      {
+        "type": "TOUCH_TARGET",
+        "msg": "a[Changelog] size: 68×18px"
+      },
+      {
+        "type": "TOUCH_TARGET",
+        "msg": "a[Status] size: 42×18px"
+      },
+      {
+        "type": "TOUCH_TARGET",
+        "msg": "a[Terms of Service] size: 108×18px"
+      },
+      {
+        "type": "TOUCH_TARGET",
+        "msg": "a[Privacy Policy] size: 89×18px"
+      },
+      {
+        "type": "TOUCH_TARGET",
+        "msg": "a[Creator Agreement] size: 125×18px"
+      },
+      {
+        "type": "TOUCH_TARGET",
+        "msg": "a[Cookie Policy] size: 87×18px"
+      },
+      {
+        "type": "TOUCH_TARGET",
+        "msg": "a[Documentation] size: 101×18px"
+      },
+      {
+        "type": "TOUCH_TARGET",
+        "msg": "a[API Reference] size: 90×18px"
+      },
+      {
+        "type": "TOUCH_TARGET",
+        "msg": "a[Creator Guide] size: 92×18px"
+      },
+      {
+        "type": "TOUCH_TARGET",
+        "msg": "a[Safety Guidelines] size: 113×18px"
+      },
+      {
+        "type": "HEADING_SKIP",
+        "msg": "Heading jump from h2 to h4: \"Product\""
+      },
+      {
+        "type": "INFO",
+        "msg": "Cards found: 6, heights: [220, 210, 202, 192]px"
+      },
+      {
+        "type": "INFO",
+        "msg": "Fonts status: loaded"
+      }
+    ]
+  },
+  {
+    "url": "http://localhost:3000/marketplace",
+    "name": "marketplace",
+    "title": "ClawShop — AI Agent Marketplace",
+    "consoleErrs": [],
+    "netErrs": [
+      {
+        "url": "http://localhost:3000/marketplace?_rsc=j6pzj",
+        "failure": "net::ERR_ABORTED"
+      },
+      {
+        "url": "http://localhost:3000/marketplace?_rsc=j6pzj",
+        "failure": "net::ERR_ABORTED"
+      }
+    ],
+    "metrics": [
+      {
+        "type": "TOUCH_TARGET",
+        "msg": "a[Skip to content] size: 1×1px"
+      },
+      {
+        "type": "TOUCH_TARGET",
+        "msg": "a[ClawShop] size: 111×28px"
+      },
+      {
+        "type": "TOUCH_TARGET",
+        "msg": "a[Browse Agents] size: 101×20px"
+      },
+      {
+        "type": "TOUCH_TARGET",
+        "msg": "a[Verification] size: 78×20px"
+      },
+      {
+        "type": "TOUCH_TARGET",
+        "msg": "a[Publish] size: 49×20px"
+      },
+      {
+        "type": "TOUCH_TARGET",
+        "msg": "button[Sign in] size: 45×20px"
+      },
+      {
+        "type": "TOUCH_TARGET",
+        "msg": "input[] size: 650×28px"
+      },
+      {
+        "type": "TOUCH_TARGET",
+        "msg": "a[Browse Agents] size: 96×18px"
+      },
+      {
+        "type": "TOUCH_TARGET",
+        "msg": "a[Publish an Agent] size: 108×18px"
+      },
+      {
+        "type": "TOUCH_TARGET",
+        "msg": "a[Verification] size: 73×18px"
+      },
+      {
+        "type": "TOUCH_TARGET",
+        "msg": "a[About] size: 40×18px"
+      },
+      {
+        "type": "TOUCH_TARGET",
+        "msg": "a[Blog] size: 27×18px"
+      },
+      {
+        "type": "TOUCH_TARGET",
+        "msg": "a[Changelog] size: 68×18px"
+      },
+      {
+        "type": "TOUCH_TARGET",
+        "msg": "a[Status] size: 42×18px"
+      },
+      {
+        "type": "TOUCH_TARGET",
+        "msg": "a[Terms of Service] size: 108×18px"
+      },
+      {
+        "type": "TOUCH_TARGET",
+        "msg": "a[Privacy Policy] size: 89×18px"
+      },
+      {
+        "type": "TOUCH_TARGET",
+        "msg": "a[Creator Agreement] size: 125×18px"
+      },
+      {
+        "type": "TOUCH_TARGET",
+        "msg": "a[Cookie Policy] size: 87×18px"
+      },
+      {
+        "type": "TOUCH_TARGET",
+        "msg": "a[Documentation] size: 101×18px"
+      },
+      {
+        "type": "TOUCH_TARGET",
+        "msg": "a[API Reference] size: 90×18px"
+      },
+      {
+        "type": "TOUCH_TARGET",
+        "msg": "a[Creator Guide] size: 92×18px"
+      },
+      {
+        "type": "TOUCH_TARGET",
+        "msg": "a[Safety Guidelines] size: 113×18px"
+      },
+      {
+        "type": "HEADING_SKIP",
+        "msg": "Heading jump from h1 to h3: \"Sentinel Guard\""
+      },
+      {
+        "type": "INFO",
+        "msg": "Cards found: 8, heights: [192, 202]px"
+      },
+      {
+        "type": "INFO",
+        "msg": "Fonts status: loaded"
+      }
+    ]
+  },
+  {
+    "url": "http://localhost:3000/agent/alpha-trader",
+    "name": "agent-detail",
+    "title": "Alpha Trader | ClawShop",
+    "consoleErrs": [],
+    "netErrs": [
+      {
+        "url": "http://localhost:3000/agent/alpha-trader?_rsc=x5zth",
+        "failure": "net::ERR_ABORTED"
+      }
+    ],
+    "metrics": [
+      {
+        "type": "TOUCH_TARGET",
+        "msg": "a[Skip to content] size: 1×1px"
+      },
+      {
+        "type": "TOUCH_TARGET",
+        "msg": "a[ClawShop] size: 111×28px"
+      },
+      {
+        "type": "TOUCH_TARGET",
+        "msg": "a[Browse Agents] size: 101×20px"
+      },
+      {
+        "type": "TOUCH_TARGET",
+        "msg": "a[Verification] size: 78×20px"
+      },
+      {
+        "type": "TOUCH_TARGET",
+        "msg": "a[Publish] size: 49×20px"
+      },
+      {
+        "type": "TOUCH_TARGET",
+        "msg": "button[Sign in] size: 45×20px"
+      },
+      {
+        "type": "TOUCH_TARGET",
+        "msg": "a[All agents] size: 85×20px"
+      },
+      {
+        "type": "TOUCH_TARGET",
+        "msg": "a[Browse Agents] size: 96×18px"
+      },
+      {
+        "type": "TOUCH_TARGET",
+        "msg": "a[Publish an Agent] size: 108×18px"
+      },
+      {
+        "type": "TOUCH_TARGET",
+        "msg": "a[Verification] size: 73×18px"
+      },
+      {
+        "type": "TOUCH_TARGET",
+        "msg": "a[About] size: 40×18px"
+      },
+      {
+        "type": "TOUCH_TARGET",
+        "msg": "a[Blog] size: 27×18px"
+      },
+      {
+        "type": "TOUCH_TARGET",
+        "msg": "a[Changelog] size: 68×18px"
+      },
+      {
+        "type": "TOUCH_TARGET",
+        "msg": "a[Status] size: 42×18px"
+      },
+      {
+        "type": "TOUCH_TARGET",
+        "msg": "a[Terms of Service] size: 108×18px"
+      },
+      {
+        "type": "TOUCH_TARGET",
+        "msg": "a[Privacy Policy] size: 89×18px"
+      },
+      {
+        "type": "TOUCH_TARGET",
+        "msg": "a[Creator Agreement] size: 125×18px"
+      },
+      {
+        "type": "TOUCH_TARGET",
+        "msg": "a[Cookie Policy] size: 87×18px"
+      },
+      {
+        "type": "TOUCH_TARGET",
+        "msg": "a[Documentation] size: 101×18px"
+      },
+      {
+        "type": "TOUCH_TARGET",
+        "msg": "a[API Reference] size: 90×18px"
+      },
+      {
+        "type": "TOUCH_TARGET",
+        "msg": "a[Creator Guide] size: 92×18px"
+      },
+      {
+        "type": "TOUCH_TARGET",
+        "msg": "a[Safety Guidelines] size: 113×18px"
+      },
+      {
+        "type": "HEADING_SKIP",
+        "msg": "Heading jump from h2 to h4: \"Best DeFi trading assistant I've used\""
+      },
+      {
+        "type": "INFO",
+        "msg": "Cards found: 0, heights: []px"
+      },
+      {
+        "type": "INFO",
+        "msg": "Fonts status: loaded"
+      }
+    ]
+  },
+  {
+    "url": "http://localhost:3000/publish",
+    "name": "publish",
+    "title": "Publish an Agent | ClawShop",
+    "consoleErrs": [],
+    "netErrs": [
+      {
+        "url": "http://localhost:3000/publish?_rsc=1b4bh",
+        "failure": "net::ERR_ABORTED"
+      }
+    ],
+    "metrics": [
+      {
+        "type": "TOUCH_TARGET",
+        "msg": "a[Skip to content] size: 1×1px"
+      },
+      {
+        "type": "TOUCH_TARGET",
+        "msg": "a[ClawShop] size: 111×28px"
+      },
+      {
+        "type": "TOUCH_TARGET",
+        "msg": "a[Browse Agents] size: 101×20px"
+      },
+      {
+        "type": "TOUCH_TARGET",
+        "msg": "a[Verification] size: 78×20px"
+      },
+      {
+        "type": "TOUCH_TARGET",
+        "msg": "a[Publish] size: 49×20px"
+      },
+      {
+        "type": "TOUCH_TARGET",
+        "msg": "button[Sign in] size: 45×20px"
+      },
+      {
+        "type": "TOUCH_TARGET",
+        "msg": "a[Creator Agreement] size: 107×16px"
+      },
+      {
+        "type": "TOUCH_TARGET",
+        "msg": "button[1Basics] size: 80×28px"
+      },
+      {
+        "type": "TOUCH_TARGET",
+        "msg": "button[2Permissions] size: 116×28px"
+      },
+      {
+        "type": "TOUCH_TARGET",
+        "msg": "button[3Pricing] size: 83×28px"
+      },
+      {
+        "type": "TOUCH_TARGET",
+        "msg": "button[4Review] size: 83×28px"
+      },
+      {
+        "type": "TOUCH_TARGET",
+        "msg": "input[] size: 670×20px"
+      },
+      {
+        "type": "TOUCH_TARGET",
+        "msg": "input[] size: 670×20px"
+      },
+      {
+        "type": "TOUCH_TARGET",
+        "msg": "input[] size: 670×20px"
+      },
+      {
+        "type": "TOUCH_TARGET",
+        "msg": "a[Browse Agents] size: 96×18px"
+      },
+      {
+        "type": "TOUCH_TARGET",
+        "msg": "a[Publish an Agent] size: 108×18px"
+      },
+      {
+        "type": "TOUCH_TARGET",
+        "msg": "a[Verification] size: 73×18px"
+      },
+      {
+        "type": "TOUCH_TARGET",
+        "msg": "a[About] size: 40×18px"
+      },
+      {
+        "type": "TOUCH_TARGET",
+        "msg": "a[Blog] size: 27×18px"
+      },
+      {
+        "type": "TOUCH_TARGET",
+        "msg": "a[Changelog] size: 68×18px"
+      },
+      {
+        "type": "TOUCH_TARGET",
+        "msg": "a[Status] size: 42×18px"
+      },
+      {
+        "type": "TOUCH_TARGET",
+        "msg": "a[Terms of Service] size: 108×18px"
+      },
+      {
+        "type": "TOUCH_TARGET",
+        "msg": "a[Privacy Policy] size: 89×18px"
+      },
+      {
+        "type": "TOUCH_TARGET",
+        "msg": "a[Creator Agreement] size: 125×18px"
+      },
+      {
+        "type": "TOUCH_TARGET",
+        "msg": "a[Cookie Policy] size: 87×18px"
+      },
+      {
+        "type": "TOUCH_TARGET",
+        "msg": "a[Documentation] size: 101×18px"
+      },
+      {
+        "type": "TOUCH_TARGET",
+        "msg": "a[API Reference] size: 90×18px"
+      },
+      {
+        "type": "TOUCH_TARGET",
+        "msg": "a[Creator Guide] size: 92×18px"
+      },
+      {
+        "type": "TOUCH_TARGET",
+        "msg": "a[Safety Guidelines] size: 113×18px"
+      },
+      {
+        "type": "HEADING_SKIP",
+        "msg": "Heading jump from h2 to h4: \"Product\""
+      },
+      {
+        "type": "INFO",
+        "msg": "Cards found: 0, heights: []px"
+      },
+      {
+        "type": "INFO",
+        "msg": "Fonts status: loaded"
+      }
+    ]
+  },
+  {
+    "url": "http://localhost:3000/verification",
+    "name": "verification",
+    "title": "Verification | ClawShop",
+    "consoleErrs": [],
+    "netErrs": [],
+    "metrics": [
+      {
+        "type": "TOUCH_TARGET",
+        "msg": "a[Skip to content] size: 1×1px"
+      },
+      {
+        "type": "TOUCH_TARGET",
+        "msg": "a[ClawShop] size: 111×28px"
+      },
+      {
+        "type": "TOUCH_TARGET",
+        "msg": "a[Browse Agents] size: 101×20px"
+      },
+      {
+        "type": "TOUCH_TARGET",
+        "msg": "a[Verification] size: 78×20px"
+      },
+      {
+        "type": "TOUCH_TARGET",
+        "msg": "a[Publish] size: 49×20px"
+      },
+      {
+        "type": "TOUCH_TARGET",
+        "msg": "button[Sign in] size: 45×20px"
+      },
+      {
+        "type": "TOUCH_TARGET",
+        "msg": "a[Browse Agents] size: 96×18px"
+      },
+      {
+        "type": "TOUCH_TARGET",
+        "msg": "a[Publish an Agent] size: 108×18px"
+      },
+      {
+        "type": "TOUCH_TARGET",
+        "msg": "a[Verification] size: 73×18px"
+      },
+      {
+        "type": "TOUCH_TARGET",
+        "msg": "a[About] size: 40×18px"
+      },
+      {
+        "type": "TOUCH_TARGET",
+        "msg": "a[Blog] size: 27×18px"
+      },
+      {
+        "type": "TOUCH_TARGET",
+        "msg": "a[Changelog] size: 68×18px"
+      },
+      {
+        "type": "TOUCH_TARGET",
+        "msg": "a[Status] size: 42×18px"
+      },
+      {
+        "type": "TOUCH_TARGET",
+        "msg": "a[Terms of Service] size: 108×18px"
+      },
+      {
+        "type": "TOUCH_TARGET",
+        "msg": "a[Privacy Policy] size: 89×18px"
+      },
+      {
+        "type": "TOUCH_TARGET",
+        "msg": "a[Creator Agreement] size: 125×18px"
+      },
+      {
+        "type": "TOUCH_TARGET",
+        "msg": "a[Cookie Policy] size: 87×18px"
+      },
+      {
+        "type": "TOUCH_TARGET",
+        "msg": "a[Documentation] size: 101×18px"
+      },
+      {
+        "type": "TOUCH_TARGET",
+        "msg": "a[API Reference] size: 90×18px"
+      },
+      {
+        "type": "TOUCH_TARGET",
+        "msg": "a[Creator Guide] size: 92×18px"
+      },
+      {
+        "type": "TOUCH_TARGET",
+        "msg": "a[Safety Guidelines] size: 113×18px"
+      },
+      {
+        "type": "HEADING_SKIP",
+        "msg": "Heading jump from h1 to h3: \"Basic\""
+      },
+      {
+        "type": "HEADING_SKIP",
+        "msg": "Heading jump from h2 to h4: \"Product\""
+      },
+      {
+        "type": "INFO",
+        "msg": "Cards found: 0, heights: []px"
+      },
+      {
+        "type": "INFO",
+        "msg": "Fonts status: loaded"
+      }
+    ]
+  }
+]
